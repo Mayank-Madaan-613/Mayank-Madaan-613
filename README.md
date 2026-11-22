@@ -24,6 +24,8 @@
   <img src="https://github-readme-streak-stats.herokuapp.com?user=Mayank-Madaan-613&theme=light" width="48%"/>
    <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Mayank-Madaan-613&layout=compact&theme=light" width="48%"/>
 </div>
+<h1>Dev Quote</h1>
+<div>It's not what AI is closing down, it's about what it's opening up</div>
 <h1>Contact Me</h1>
 <div align="center">
   <a href="https://www.linkedin.com/in/mayank-madaan-dev/"><img src="https://skillicons.dev/icons?i=linkedin&theme=light"/></a>
