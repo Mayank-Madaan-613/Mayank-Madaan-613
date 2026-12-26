@@ -7,9 +7,9 @@
 <h1>About Me</h1>
 <ul>
   <li>📖Student: <strong>Exploring and gaining skills in tech</strong></li>
-  <li>🔭Exploring: <strong>Cybersecurity, Machine Learning, Full Stack Development</strong></li>
+  <li>🔭Exploring: <strong>Generative AI, Computer Vision, Machine Learning, Full Stack Development</strong></li>
   <li>📍Based in: <strong>New Delhi</strong></li>
-  <li>💼Looking for:<strong>Internships and Junior Developer Roles</strong></li>
+  <li>💼Looking for:<strong>Internships and Developer Roles</strong></li>
   <li>🤝My Stack: <strong>Python, Java, FastAPI, MySQL, HTML5, CSS3, JavaScript, CPP</strong></li>
   <li>⚙️Building: <strong>Projects in various Fields</strong></li>
 </ul>
